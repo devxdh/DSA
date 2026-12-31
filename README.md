@@ -1,2 +1,2 @@
 # DSA
-My daily code and DSA practice repository.
+My daily code, DSA, and problem solving repository.
